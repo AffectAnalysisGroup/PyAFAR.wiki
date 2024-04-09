@@ -1,4 +1,4 @@
-### How to Download
+## How to Download
 Download the .whl file of the latest version from PyAFAR's [release](https://github.com/AffectAnalysisGroup/PyAFAR/releases) website.
 
 ## Dependencies
