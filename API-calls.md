@@ -1,0 +1,1 @@
+This page shows how PyAFAR can be called from python code
