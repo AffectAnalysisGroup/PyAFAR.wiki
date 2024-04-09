@@ -18,7 +18,7 @@ sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
 sudo apt install g++-11
 ```
 
-We encourage users to install CUDA on their own.
+We encourage users to install CUDA on their own. PyAFAR GPU capabilities work only on Ubuntu or WSL2.
 
 ## Downloading models
 
