@@ -31,14 +31,18 @@ These are necessary settings that include path to videos to process, save and ot
 
 
 ## Python Interface
-To use PyAFAR in your Python code import `adult_afar` or `infant_afar` and set the above-mentioned flags. An example for adult video and infant video usage are shown below.
+To use PyAFAR in your Python code import `adult_afar` or `infant_afar` and set the above-mentioned flags. An example of adult video and infant video usage are shown below.
 
 ```
 # using PyAFAR's adult models
 from PyAFAR.adult_afar import adult_afar
+import pandas as pd
+# note that PID enables person tracking
 adult_result = adult_afar(filename=<insert video>,  AUs=["au_1", "au_2","au_4", "au_6","au_7", "au_10","au_12", "au_14","au_15", "au_17","au_23", "au_24"], GPU=True, max_frames=1000, AU_Int=["au_6", "au_10","au_12", "au_14","au_17"], batch_size=100, PID=False)
+adult_df = pd.DataFrame.from_dict(adult_result)
 
 # using PyAFAR's infant models
 from PyAFAR.infant_afar import infant_afar
 infant_result = infant_afar(filename=<insert video>, AUs=["au_6", "au_4", "au_12"], GPU=False, max_frames=1000)
+infant_df = pd.DataFrame.from_dict(infant_result)
 ```
