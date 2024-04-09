@@ -2,20 +2,31 @@
 Download the .whl file of the latest version from PyAFAR's [release](https://github.com/AffectAnalysisGroup/PyAFAR/releases) website.
 
 ## Dependencies
-In your terminal, run the following code to install PyAFAR:
+The following steps will help PyAFAR installation.
 
+1. Create a python3.7 environment and activate it
 ```
-conda env create -n pyafar python=3.7 # and activate the environment; rest of the steps are to be done in the environment
+conda env create -n pyafar python=3.7
+conda activate pyafar
+```
+
+2. Install dlib and make
+```
 conda install conda-forge:dlib
 conda install cmake
-pip install PyAFAR-1.0-py3-none-any.whl
 ```
 
-If you are installing PyAFAR on Ubuntu, you may need additional requirements below:
+If you are installing on Ubuntu, dlib may need additional requirements below:
 
 ```
 sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
 sudo apt install g++-11
+```
+
+3. Install PyAFAR
+
+```
+pip install PyAFAR-1.0-py3-none-any.whl
 ```
 
 We encourage users to install CUDA on their own. PyAFAR GPU capabilities work only on Ubuntu or WSL2.
