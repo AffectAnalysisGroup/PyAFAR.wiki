@@ -68,4 +68,4 @@ where `Int_au_i` column in the CSV is the intensity of `AU i` expressed by `Pers
 
 PyAFAR can predict various face based affect related features as demonstrated below
 
-![demo_gif](../images/pyafar_demo.gif)
+![demo_gif](https://github.com/AffectAnalysisGroup/PyAFAR/blob/main/resources/images/pyafar_demo.gif)
