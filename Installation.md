@@ -1,5 +1,5 @@
 ## How to Download
-Download the .whl file of the latest version from PyAFAR's [release](https://github.com/AffectAnalysisGroup/PyAFAR/releases) website.
+Download the .whl file of the latest release from PyAFAR's [release](https://github.com/AffectAnalysisGroup/PyAFAR/releases) website. If you wish to use the GPU version of PyAFAR use the latest release that ends with `gpu` tag otherwise select `cpu`.
 
 ## Dependencies
 The following steps will help PyAFAR installation.
