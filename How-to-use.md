@@ -4,6 +4,8 @@ PyAFAR offers a GUI and a Python interface for domain experts and computational 
 
 ## GUI usage
 
+In your terminal run `PyAFARGUI` to invoke the GUI and follow the below instructions.
+
 The `basic settings` is the default configuration that provides all possible outputs including person-tracking for all videos in the folder. If you need a specific set of AUs or have a large number of videos and want to save time, click on the `advanced settings` tab to select your requirements.
 
 ### Basic settings
