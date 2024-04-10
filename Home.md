@@ -8,7 +8,7 @@ PyAFAR GPU capabilities work only on Linux or WSL2.
 
 ## Modules
 
-![pyafar_pipeline](https://github.com/AffectAnalysisGroup/PyAFAR/images/pyafar_pipeline_updated.jpg)
+![pyafar_pipeline](https://github.com/AffectAnalysisGroup/PyAFAR/blob/main/images/pyafar_pipeline_updated.jpg)
 
 - `Facial Landmarks, Head Pose and Tracking`: Face detection and landmark prediction is done using the [MediaPipe](https://research.google/pubs/pub48292/) library. Tracking is performed using the [FaceNet](https://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Schroff_FaceNet_A_Unified_2015_CVPR_paper.pdf). The Perspective-n-Point (PnP) method is used to predict Roll, Pitch and Yaw
 - `Face Normalization`: The landmark predictions are used to normalize faces using the [dlib](http://dlib.net/) library.
