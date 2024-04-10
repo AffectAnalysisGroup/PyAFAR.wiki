@@ -1,12 +1,14 @@
 # PyAFAR
 
-PyAFAR is a Python-based, open-source facial action unit detection library for use with adults and infants. For an introduction to PyAFAR and understanding of the Facial Affect Coding System (FACS), visit our [website](https://affectanalysisgroup.github.io/PyAFAR/).
+PyAFAR is a Python-based, open-source facial action unit detection library for use with adults and infants. For an introduction to PyAFAR and understanding the Facial Affect Coding System (FACS), visit our [website](https://affectanalysisgroup.github.io/PyAFAR/).
 
 PyAFAR comes as an executable file for Windows, Linux (Ubuntu), and Mac platforms. It can be used as an out-of-the-box software with no additional proprietary dependency requirements.
 
+PyAFAR GPU capabilities work only on Linux or WSL2.
+
 ## Modules
 
-![pyafar_pipeline](./resources/images/pyafar_pipeline.JPG)
+![pyafar_pipeline](https://github.com/AffectAnalysisGroup/PyAFAR/images/pyafar_pipeline_updated.jpg)
 
 - `Facial Landmarks, Head Pose and Tracking`: Face detection and landmark prediction is done using the [MediaPipe](https://research.google/pubs/pub48292/) library. Tracking is performed using the [FaceNet](https://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Schroff_FaceNet_A_Unified_2015_CVPR_paper.pdf). The Perspective-n-Point (PnP) method is used to predict Roll, Pitch and Yaw
 - `Face Normalization`: The landmark predictions are used to normalize faces using the [dlib](http://dlib.net/) library.
@@ -28,8 +30,7 @@ PyAFAR is a result of the following publications. If you use PyAFAR in your work
   organization={IEEE}
 }
 ```
-**Infant AU detector**
-
+If you are using our *Infant* AU detector, in addition to the `pipeline` work also cite:
 ```
 @inproceedings{ertugrulpyafar,
   title={Expanding PyAFAR: A Novel Privacy-Preserving Infant AU Detector},
@@ -38,27 +39,12 @@ PyAFAR is a result of the following publications. If you use PyAFAR in your work
   year={2024},
   organization={IEEE}
 }
-
-@article{onal2023infant,
-  title={Infant AFAR: Automated facial action recognition in infants},
-  author={Onal Ertugrul, Itir and Ahn, Yeojin Amy and Bilalpur, Maneesh and Messinger, Daniel S and Speltz, Matthew L and Cohn, Jeffrey F},
-  journal={Behavior research methods},
-  volume={55},
-  number={3},
-  pages={1024--1035},
-  year={2023},
-  publisher={Springer}
-}
 ```
 
 ## License
 
-Copyright (c) 2024 AffectAnalysisGroup
+Copyright (c) 2024 AffectAnalysisGroup.
 
 AFAR is freely available for free non-commercial use, and may be redistributed under these conditions. Interested in a commercial license? Please contact <a href="https://www.jeffcohn.net/">Jeffrey Cohn</a>.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+See complete license information [here](https://github.com/AffectAnalysisGroup/PyAFAR/blob/main/LICENSE).
